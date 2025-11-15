@@ -1,0 +1,157 @@
+/* ---------- Basic layout ---------- */
+:root{
+  --bg:#ffffff;
+  --muted:#666666;
+  --border:#ddd;
+  --accent:#333333;
+  --filter-bg:#f3f3f3;
+  margin: 0;
+  padding: 0;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: #222; }
+
+.container {
+  max-width: 980px;
+  margin: 28px auto;
+  padding: 20px;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 26px;
+  font-weight: 700;
+}
+
+/* ---------- Filter ---------- */
+.filter-box {
+  background: var(--filter-bg);
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-title {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+
+.filter-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: rgba(0,0,0,0.08);
+}
+
+.table-wrapper {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #f5f5f5;
+  padding: 14px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+td {
+  padding: 14px;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:last-child td {
+  border-bottom: none; /* remove last border */
+}
+
+.center {
+  text-align: center;
+}
+
+/* remove row striping */
+.row-light, .row-dark {
+  background: white !important;
+}
+.center { text-align: center; }
+
+/* ---------- Mobile card styles ---------- */
+.mobile { display: none; } /* default hidden - shown in small screens */
+
+.movie-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+
+.movie-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.movie-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.movie-year {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.movie-genre {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ---------- Footer text ---------- */
+.footer-text {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .desktop { display: none; }
+  .mobile { display: block; }
+  .main-title { font-size: 22px; }
+  .filter-title { font-size: 16px; }
+}
